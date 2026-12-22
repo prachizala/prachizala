@@ -1,14 +1,14 @@
-# Hi, I'm Prachi Zala (Zala Prachi), a Full Stack Developer at Udaanworks in Ahmedabad, India
+# Hi, I'm Prachi Zala (Zala Prachi) — Junior AI Developer Intern @ Catalyzer & Full Stack Developer @ Udaanworks
 
 <div align="center">
 
   <!-- Dynamic Typing Header -->
   <a href="https://github.com/prachizala">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=860&lines=Hey+there!+%F0%9F%91%8B+I'm+Prachi+Zala;Full+Stack+Developer+%40+Udaanworks+%F0%9F%9A%80;Python%2C+TypeScript%2C+FastAPI+%26+Next.js;Distributed+Backend+%26+Modern+Frontend;Contributor+%40+Starlette+(FastAPI+Core)+%E2%9C%A8" alt="Prachi Zala - Full Stack Developer at Udaanworks" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=860&lines=Hey+there!+%F0%9F%91%8B+I'm+Prachi+Zala;Jr.+AI+Dev+Intern+%40+Catalyzer+(Chiripal+Group);Full+Stack+Developer+%40+Udaanworks+(Remote);Python%2C+Selenium%2C+AWS%2C+React+%26+FastAPI;Contributor+%40+Starlette+(FastAPI+Core)+%E2%9C%A8" alt="Prachi Zala - Junior AI Developer Intern at Catalyzer & Full Stack Developer at Udaanworks" />
   </a>
 
   <p align="center">
-    <strong>📍 Ahmedabad, Gujarat, India</strong> • <strong>🚀 Full Stack Developer @ Udaanworks</strong> • <strong>💻 Python, TypeScript, FastAPI & Next.js</strong>
+    <strong>📍 Shela, Ahmedabad, Gujarat</strong> • <strong>🤖 Jr. AI Dev Intern @ Catalyzer (Chiripal Group)</strong> • <strong>🚀 Full Stack Dev @ Udaanworks (Remote)</strong>
   </p>
 
   <!-- Social & Credential Badges -->
@@ -35,17 +35,20 @@
 
 ```yaml
 name: Prachi Zala
-current_role: Full Stack Developer @ Udaanworks 🚀
+current_roles:
+  - Junior AI Developer Intern @ Catalyzer (Skill Division, Chiripal Group) [Full-Time, Shela, Ahmedabad]
+  - Full Stack Developer @ Udaanworks [Permanent Member, Remote — 14-Day Client Delivery]
 education: Bachelor of Computer Applications (BCA) @ Shanti Business School, Ahmedabad (CGPA: 9.12)
 role: Full Stack Developer | Distributed Backend & Modern Frontend Engineer
 focus_areas: [Distributed Backend, Modern Frontend, FastAPI, Next.js, Python, TypeScript, GraphRAG]
 open_source: Contributor @ Starlette (FastAPI Core - RFC 9110 Compliance)
 hackathons: 6x Team Leader (SIH Internal 🥈, HACKCULT '26, Hackbriven, VORTEX 2K26, SOU)
-core_stack: [Python, TypeScript, FastAPI, Next.js 14, Celery, Redis, Docker Compose, PostgreSQL]
+core_stack: [Python, Selenium, AWS, React, TypeScript, FastAPI, Next.js 14, Celery, Redis, PostgreSQL]
 current_learning: [High-Concurrency Distributed Systems, Event-Driven Architecture, Micro-Frontends]
 ```
 
-* 🚀 **Full Stack Developer** at **[Udaanworks](https://udaanworks.com/)**, engineering scalable SaaS architectures and asynchronous backend workflows with **Python, TypeScript, FastAPI, and Next.js**.
+* 🤖 **Junior AI Developer Intern** at **[Catalyzer](https://catalyzer.one/) (Skill Division, Chiripal Group)** — Shela, Ahmedabad *(Full-Time)*: Leading the automation team building **Python & Selenium** workflows, **AWS** cloud servers, and **React** frontends.
+* 🚀 **Full Stack Developer *(Permanent Member)*** at **[Udaanworks](https://udaanworks.com/)** *(Remote)*: Delivering production client web and mobile apps in a 14-day turnaround with **Python, TypeScript, FastAPI, and Next.js**.
 * 🌐 **Open-Source Contributor:** Contributed to **[encode/starlette](https://github.com/encode/starlette)** (the ASGI framework powering FastAPI) for RFC 9110 HTTP specification compliance on empty responses.
 * 🎓 **Academic Excellence:** Pursuing BCA at Shanti Business School, Ahmedabad with a **9.12 CGPA**.
 * 🏆 **6× Hackathon Team Leader:** Led engineering squads to 2nd place in SIH 2026 Internal, and built award-winning prototypes at HACKCULT '26, Hackbriven, and VOYAGEHACK 4.0.
@@ -58,12 +61,23 @@ current_learning: [High-Concurrency Distributed Systems, Event-Driven Architectu
 <table>
   <tr>
     <td width="100%">
-      <h3><b>🚀 Full Stack Developer</b> — <a href="https://udaanworks.com/"><b>Udaanworks</b></a></h3>
-      <p><b>Nov 2026 – Present • Ahmedabad, Gujarat, India</b></p>
-      <p><b>Full Stack Languages & Technologies:</b> <code>Python</code> • <code>TypeScript</code> • <code>JavaScript</code> • <code>FastAPI</code> • <code>Next.js 14</code> • <code>PostgreSQL</code> • <code>Redis</code></p>
+      <h3><b>🤖 Junior AI Developer Intern</b> — <a href="https://catalyzer.one/"><b>Catalyzer (Skill Division, Chiripal Group)</b></a></h3>
+      <p><b>Nov 2026 – Present • Full-Time (On-site) • Shela, Ahmedabad, Gujarat</b></p>
+      <p><b>Tech Stack:</b> <code>Python</code> • <code>Selenium</code> • <code>AWS</code> • <code>React</code> • <code>Automation Workflows</code></p>
       <ul>
-        <li><b>Backend & Systems:</b> Architecting asynchronous RESTful APIs, Redis background task queues, and resilient database schemas.</li>
-        <li><b>Frontend & UI:</b> Engineering responsive, high-performance web applications using Next.js 14, React, and modern component systems.</li>
+        <li><b>Automation & Team Leadership:</b> Leading the development team to design and ship internal automation pipelines and AI-driven workflows using Python and Selenium.</li>
+        <li><b>Cloud & Frontend:</b> Provisioned and configured AWS cloud server infrastructure and built responsive React frontend dashboards for internal operations.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <h3><b>🚀 Full Stack Developer (Permanent Member)</b> — <a href="https://udaanworks.com/"><b>Udaanworks</b></a></h3>
+      <p><b>Nov 2026 – Present • Remote • Client Web &amp; App Delivery (14-Day Sprint)</b></p>
+      <p><b>Tech Stack:</b> <code>Python</code> • <code>TypeScript</code> • <code>JavaScript</code> • <code>FastAPI</code> • <code>Next.js 14</code> • <code>PostgreSQL</code> • <code>Redis</code></p>
+      <ul>
+        <li><b>Rapid Client Delivery:</b> Permanent remote engineering member delivering production web and mobile applications to clients within a 14-day turnaround.</li>
+        <li><b>Full-Stack Engineering:</b> Building async FastAPI services, Redis task queues, PostgreSQL schemas, and responsive Next.js 14 + TypeScript interfaces.</li>
       </ul>
     </td>
   </tr>
@@ -126,6 +140,7 @@ current_learning: [High-Concurrency Distributed Systems, Event-Driven Architectu
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 
 ---
 
