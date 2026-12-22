@@ -32,7 +32,7 @@ To configure this on GitHub:
 * Provisioned and configured cloud server infrastructure on AWS to host and deploy internal automation services.
 * Building clean, responsive frontend interfaces using React with dashboards and controls for internal users.
 
-### Role 2: Full Stack Developer @ Udaanworks (Nov 2026 – Present | Remote • 14-Day Client Delivery)
+### Role 2: Full Stack Developer @ Udaanworks (Oct 2026 – Present | Remote • 14-Day Client Delivery)
 * **Focus**: Full-Stack Web Development, Mobile Apps, REST APIs, Database Design
 * Architecting and delivering production web and mobile applications for clients on a 14-day delivery cycle.
 * Building scalable backend services, RESTful APIs, and structured database schemas.
