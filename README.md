@@ -52,7 +52,7 @@ current_learning: [High-Concurrency Distributed Systems, Event-Driven Architectu
 * 🌐 **Open-Source Contributor:** Contributed to **[encode/starlette](https://github.com/encode/starlette)** (the ASGI framework powering FastAPI) for RFC 9110 HTTP specification compliance on empty responses.
 * 🎓 **Academic Excellence:** Pursuing BCA at Shanti Business School, Ahmedabad with a **9.12 CGPA**.
 * 🏆 **6× Hackathon Team Leader:** Led engineering squads to 2nd place in SIH 2026 Internal, and built award-winning prototypes at HACKCULT '26, Hackbriven, and VOYAGEHACK 4.0.
-* ⚡ **Systems Engineering:** Passionate about distributed queues, real-time media engines, and resilient data architectures *(detailed in the Flagship Systems table below)*.
+* ⚡ **Systems Engineering:** Passionate about distributed queues, real-time media engines, and resilient data architectures *(detailed in the Flagship Systems cards below)*.
 
 ---
 
@@ -144,8 +144,6 @@ current_learning: [High-Concurrency Distributed Systems, Event-Driven Architectu
 
 ---
 
----
-
 ### 🚀 Featured Engineering Systems
 
 <table>
@@ -182,7 +180,7 @@ current_learning: [High-Concurrency Distributed Systems, Event-Driven Architectu
 <p align="center">
   <br/>
   <a href="https://github.com/prachizala?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_30+_Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white&borderColor=F85D7F" alt="Explore All Repositories" />
+    <img src="https://img.shields.io/badge/Explore_All_30+_Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" />
   </a>
   &nbsp;
   <a href="https://prachizala.vercel.app/" target="_blank">
