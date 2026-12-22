@@ -73,7 +73,7 @@ current_learning: [High-Concurrency Distributed Systems, Event-Driven Architectu
   <tr>
     <td width="100%">
       <h3><b>🚀 Full Stack Developer</b> — <a href="https://udaanworks.com/"><b>Udaanworks</b></a></h3>
-      <p><b>Nov 2026 – Present • Remote • Client Web &amp; App Delivery (14-Day Sprint)</b></p>
+      <p><b>Oct 2026 – Present • Remote • Client Web &amp; App Delivery (14-Day Sprint)</b></p>
       <p><b>Focus:</b> <code>Full-Stack Web Development</code> • <code>Mobile Apps</code> • <code>REST APIs</code> • <code>Database Design</code></p>
       <ul>
         <li><b>Rapid Client Delivery:</b> Architecting and shipping production web and mobile applications for clients on a 14-day delivery cycle.</li>
