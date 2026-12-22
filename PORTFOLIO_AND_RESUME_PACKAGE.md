@@ -33,10 +33,10 @@ To configure this on GitHub:
 * Building clean, responsive frontend interfaces using React with dashboards and controls for internal users.
 
 ### Role 2: Full Stack Developer @ Udaanworks (Nov 2026 – Present | Remote • 14-Day Client Delivery)
-* **Core Stack**: MongoDB, Express.js, React, Node.js (MERN), Next.js, TypeScript, JavaScript
+* **Focus**: Full-Stack Web Development, Mobile Apps, REST APIs, Database Design
 * Architecting and delivering production web and mobile applications for clients on a 14-day delivery cycle.
-* Building scalable RESTful APIs with Node.js and Express.js, backed by structured MongoDB schemas.
-* Engineering responsive full-stack interfaces and reusable component libraries with React, Next.js, and TypeScript.
+* Building scalable backend services, RESTful APIs, and structured database schemas.
+* Engineering responsive full-stack interfaces and reusable component systems across client projects.
 * Shipping client builds with clean architecture, version control, automated testing, and reliable CI/CD deployments.
 
 ### Open-Source & Badges
