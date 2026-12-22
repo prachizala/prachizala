@@ -37,7 +37,7 @@
 name: Prachi Zala
 current_roles:
   - Junior AI Developer Intern @ Catalyzer (Skill Division, Chiripal Group) [Full-Time, Shela, Ahmedabad]
-  - Full Stack Developer @ Udaanworks [Permanent Member, Remote — 14-Day Client Delivery]
+  - Full Stack Developer @ Udaanworks [Remote — MERN & Next.js]
 education: Bachelor of Computer Applications (BCA) @ Shanti Business School, Ahmedabad (CGPA: 9.12)
 role: Full Stack Developer | Distributed Backend & Modern Frontend Engineer
 focus_areas: [Distributed Backend, Modern Frontend, FastAPI, Next.js, Python, TypeScript, GraphRAG]
@@ -48,7 +48,7 @@ current_learning: [High-Concurrency Distributed Systems, Event-Driven Architectu
 ```
 
 * 🤖 **Junior AI Developer Intern** at **[Catalyzer](https://catalyzer.one/) (Skill Division, Chiripal Group)** — Shela, Ahmedabad *(Full-Time)*: Leading the automation team building **Python & Selenium** workflows, **AWS** cloud servers, and **React** frontends.
-* 🚀 **Full Stack Developer *(Permanent Member)*** at **[Udaanworks](https://udaanworks.com/)** *(Remote)*: Delivering production client web and mobile apps in a 14-day turnaround with **Python, TypeScript, FastAPI, and Next.js**.
+* 🚀 **Full Stack Developer** at **[Udaanworks](https://udaanworks.com/)** *(Remote)*: Delivering production client web and mobile applications on a 14-day sprint using the **MERN Stack (MongoDB, Express.js, React, Node.js), Next.js, and TypeScript**.
 * 🌐 **Open-Source Contributor:** Contributed to **[encode/starlette](https://github.com/encode/starlette)** (the ASGI framework powering FastAPI) for RFC 9110 HTTP specification compliance on empty responses.
 * 🎓 **Academic Excellence:** Pursuing BCA at Shanti Business School, Ahmedabad with a **9.12 CGPA**.
 * 🏆 **6× Hackathon Team Leader:** Led engineering squads to 2nd place in SIH 2026 Internal, and built award-winning prototypes at HACKCULT '26, Hackbriven, and VOYAGEHACK 4.0.
@@ -72,12 +72,12 @@ current_learning: [High-Concurrency Distributed Systems, Event-Driven Architectu
   </tr>
   <tr>
     <td width="100%">
-      <h3><b>🚀 Full Stack Developer (Permanent Member)</b> — <a href="https://udaanworks.com/"><b>Udaanworks</b></a></h3>
+      <h3><b>🚀 Full Stack Developer</b> — <a href="https://udaanworks.com/"><b>Udaanworks</b></a></h3>
       <p><b>Nov 2026 – Present • Remote • Client Web &amp; App Delivery (14-Day Sprint)</b></p>
-      <p><b>Tech Stack:</b> <code>Python</code> • <code>TypeScript</code> • <code>JavaScript</code> • <code>FastAPI</code> • <code>Next.js 14</code> • <code>PostgreSQL</code> • <code>Redis</code></p>
+      <p><b>Tech Stack:</b> <code>MongoDB</code> • <code>Express.js</code> • <code>React</code> • <code>Node.js</code> • <code>Next.js</code> • <code>TypeScript</code> • <code>JavaScript</code></p>
       <ul>
-        <li><b>Rapid Client Delivery:</b> Permanent remote engineering member delivering production web and mobile applications to clients within a 14-day turnaround.</li>
-        <li><b>Full-Stack Engineering:</b> Building async FastAPI services, Redis task queues, PostgreSQL schemas, and responsive Next.js 14 + TypeScript interfaces.</li>
+        <li><b>Rapid Client Delivery:</b> Architecting and shipping production web and mobile applications for clients on a 14-day delivery cycle.</li>
+        <li><b>MERN &amp; Full-Stack Engineering:</b> Building RESTful APIs with Node.js and Express.js, MongoDB schemas, and responsive React / Next.js + TypeScript interfaces.</li>
       </ul>
     </td>
   </tr>
