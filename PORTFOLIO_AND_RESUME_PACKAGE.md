@@ -41,7 +41,6 @@ To configure this on GitHub:
 
 ### Open-Source & Badges
 * **Starlette (FastAPI Core ASGI Framework)**: Contributed to RFC 9110 specification compliance on empty HTTP response headers (Issue #3786).
-* **GitHub Achievements**: Pull Shark Silver (138+ Merged PRs), Pair Extraordinaire (Co-Author Badge), and 1,000+ verifiable contributions.
 * **6× Hackathon Team Leader**: SIH 2026 Internal (2nd Place), HACKCULT '26, Hackbriven National, SOU Mini, VORTEX 2K26, VOYAGEHACK 4.0.
 
 ---
