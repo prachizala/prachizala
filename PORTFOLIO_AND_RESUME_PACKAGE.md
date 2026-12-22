@@ -1,5 +1,5 @@
 # Prachi Zala — Portfolio, Resume & Career Launch Package
-*Full Stack Developer @ Udaanworks | BCA (CGPA 9.12) | [github.com/prachizala](https://github.com/prachizala) | prachizala2003@gmail.com*
+*Junior AI Developer Intern @ Catalyzer (Skill Division, Chiripal Group) | Full Stack Developer @ Udaanworks (Remote) | BCA (CGPA 9.12) | [github.com/prachizala](https://github.com/prachizala) | prachizala2003@gmail.com*
 
 ---
 
@@ -25,12 +25,19 @@ To configure this on GitHub:
 
 ## 2. Professional Resume Summary & Experience
 
-### Role: Full Stack Developer @ Udaanworks (Nov 2026 – Present | Ahmedabad, India)
+### Role 1: Junior AI Developer Intern @ Catalyzer — Skill Division, Chiripal Group (Nov 2026 – Present | Full-Time, On-site • Shela, Ahmedabad)
+* **Core Stack**: Python, Selenium, AWS (Cloud Servers), React, Automation Workflows
+* Leading the development team to design, build, and ship internal automation pipelines and AI-driven workflows.
+* Developing reliable browser and process automation scripts using Python and Selenium for operational tasks.
+* Provisioned and configured cloud server infrastructure on AWS to host and deploy internal automation services.
+* Building clean, responsive frontend interfaces using React with dashboards and controls for internal users.
+
+### Role 2: Full Stack Developer (Permanent Member) @ Udaanworks (Nov 2026 – Present | Remote • 14-Day Client Delivery)
 * **Core Stack**: Python, TypeScript, FastAPI, Next.js 14, PostgreSQL, Redis, Docker Compose
-* Architecting asynchronous RESTful microservices, resilient database schemas, and background task pipelines using FastAPI and PostgreSQL.
-* Engineering responsive, accessible full-stack interfaces and component design systems using Next.js 14 (App Router) and TypeScript.
-* Implementing Redis caching layers, automated data validation pipelines, and Docker containerized development environments.
-* Delivering production SaaS features with strict type annotations, comprehensive unit testing, and automated GitHub Actions CI/CD.
+* Permanent remote member delivering production web and mobile applications to clients within a 14-day turnaround.
+* Architecting async RESTful APIs, PostgreSQL schemas, and Redis task queues with FastAPI.
+* Engineering responsive full-stack web interfaces and reusable UI components with Next.js 14 and TypeScript.
+* Shipping client builds with Docker Compose, strict typing, automated tests, and GitHub Actions CI/CD.
 
 ### Open-Source & Badges
 * **Starlette (FastAPI Core ASGI Framework)**: Contributed to RFC 9110 specification compliance on empty HTTP response headers (Issue #3786).
