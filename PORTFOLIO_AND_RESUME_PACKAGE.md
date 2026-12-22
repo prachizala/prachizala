@@ -32,12 +32,12 @@ To configure this on GitHub:
 * Provisioned and configured cloud server infrastructure on AWS to host and deploy internal automation services.
 * Building clean, responsive frontend interfaces using React with dashboards and controls for internal users.
 
-### Role 2: Full Stack Developer (Permanent Member) @ Udaanworks (Nov 2026 – Present | Remote • 14-Day Client Delivery)
-* **Core Stack**: Python, TypeScript, FastAPI, Next.js 14, PostgreSQL, Redis, Docker Compose
-* Permanent remote member delivering production web and mobile applications to clients within a 14-day turnaround.
-* Architecting async RESTful APIs, PostgreSQL schemas, and Redis task queues with FastAPI.
-* Engineering responsive full-stack web interfaces and reusable UI components with Next.js 14 and TypeScript.
-* Shipping client builds with Docker Compose, strict typing, automated tests, and GitHub Actions CI/CD.
+### Role 2: Full Stack Developer @ Udaanworks (Nov 2026 – Present | Remote • 14-Day Client Delivery)
+* **Core Stack**: MongoDB, Express.js, React, Node.js (MERN), Next.js, TypeScript, JavaScript
+* Architecting and delivering production web and mobile applications for clients on a 14-day delivery cycle.
+* Building scalable RESTful APIs with Node.js and Express.js, backed by structured MongoDB schemas.
+* Engineering responsive full-stack interfaces and reusable component libraries with React, Next.js, and TypeScript.
+* Shipping client builds with clean architecture, version control, automated testing, and reliable CI/CD deployments.
 
 ### Open-Source & Badges
 * **Starlette (FastAPI Core ASGI Framework)**: Contributed to RFC 9110 specification compliance on empty HTTP response headers (Issue #3786).
